@@ -1,12 +1,11 @@
 # 👋 Hi, I'm Grace Ogunniyi
 
-### Cybersecurity Professional | Identity & Access Management | IT Audit | Cloud Security
+### Cybersecurity Professional | Identity & Access Management | AWS Certified Solutions Architect | IT Audit | Cloud Security
 
 📍 Texas, United States
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kemi-ogunniyi/)
 [![GitHub](https://img.shields.io/badge/GitHub-Cloudadapt-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cloudadapt)
-
 
 ## 👩‍💻 Professional Summary
 
@@ -27,8 +26,7 @@ technology environments.
 My professional interests extend to identity security, cloud
 security, security automation, and DevSecOps.
 
-
-## 🛡️ Core Cybersecurity Competencies
+Core Cybersecurity Competencies
 
 ### Identity and Access Management (IAM)
 
@@ -65,16 +63,16 @@ security, security automation, and DevSecOps.
 - Security Automation
 - CI/CD Fundamentals
 
-## 🧰 Technical Tools and Technologies
+Technical Tools and Technologies
 
-### Cloud and Infrastructure
+Cloud and Infrastructure
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=for-the-badge&logo=terraform&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-### Programming and Automation
+Programming and Automation
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white)
@@ -96,8 +94,7 @@ security, security automation, and DevSecOps.
 | Version Control | Git, GitHub |
 | CI/CD | GitHub Actions |
 
-
-## 📚 Security Frameworks and Standards
+## Security Frameworks and Standards
 
 | Framework | Focus Area |
 |-----------|------------|
@@ -109,9 +106,8 @@ security, security automation, and DevSecOps.
 | Zero Trust | Identity-Centric Security |
 | Least Privilege | Access Control |
 
----
 
-## 💼 Cybersecurity Project Portfolio
+## Cybersecurity Project Portfolio
 
 ### Cloud Security and Infrastructure Projects
 
@@ -134,10 +130,9 @@ security, security automation, and DevSecOps.
 | Access Review Automation | Automate access analysis using Python |
 
 These planned projects will be documented with their objectives,
-methodologies, technical findings and remediation recommendations.
+methodologies, technical findings, and remediation recommendations.
 
-
-## 📋 Operational Deliverables
+## Operational Deliverables
 
 My professional experience includes preparing, reviewing,
 and evaluating the following deliverables.
@@ -147,7 +142,7 @@ and evaluating the following deliverables.
 | Access Review Assessments | Evaluate access appropriateness |
 | Segregation of Duties Analysis | Identify conflicting access |
 | Risk and Control Matrices | Map risks to mitigating controls |
-| Security Control Testing | Evaluate control effectiveness |
+| Security Control Testing | Evaluate control effectiveness 
 | Audit Workpapers | Document procedures, evidence and conclusions |
 | Issue Validation Reports | Verify remediation effectiveness |
 | Risk Assessment Reports | Identify and evaluate technology risks |
@@ -156,17 +151,24 @@ and evaluating the following deliverables.
 All public portfolio documentation uses authorized,
 sanitized or simulated information to protect confidentiality.
 
+## 🎓 Certifications and Education
 
-## 🎓 Education and Professional Credentials
+### Professional Certifications
 
-- Bachelor of Science in Information Technology
+- AWS Certified Solutions Architect – Associate
+- AWS Certified Cloud Practitioner
 - Certified ScrumMaster (CSM)
 - ICAgile Certified Professional – Agile Coaching (ICP-ACC)
+
+### Professional Examinations
+
 - Certified Information Systems Auditor (CISA) – Examination Passed
 
----
+### Education
 
-## 🎯 Areas of Professional Interest
+- Bachelor of Science in Information Technology
+
+##  Areas of Professional Interest
 
 - Identity Security and Governance
 - Cloud Security Engineering
@@ -176,16 +178,14 @@ sanitized or simulated information to protect confidentiality.
 - Enterprise Risk Management
 - Artificial Intelligence in Cybersecurity
 
-
-## 🤝 Let's Connect
+## Let's Connect
 
 I welcome opportunities to collaborate on cybersecurity,
 identity security, cloud security and technology risk initiatives.
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/kemi-ogunniyi/)
 - 💻 [GitHub](https://github.com/Cloudadapt)
-- 📧 grace.ogunniyi83@gmail.com, grace.ogunniyi@yahoo.com
+- 📧 grace.ogunniyi83@gmail.com
 
----
 
-**Grace Ogunniyi | Cybersecurity • Identity Security • Technology Risk**
+Grace Ogunniyi | Cybersecurity • Identity Security • Technology Risk
