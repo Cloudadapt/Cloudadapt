@@ -1,4 +1,6 @@
+![Cybersecurity portfolio banner](assets/cybersecurity-banner.png)
 
+ 
  Hi, I'm Grace Ogunniyi
 
 ### Cybersecurity Analyst | Security Operations (SOC) | Cloud Security | Identity Security
