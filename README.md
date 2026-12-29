@@ -4,7 +4,6 @@ Cybersecurity Professional | Identity & Access Management | Cloud Security | IT 
 
 📍 Texas, United States
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kemi-ogunniyi/)
 [![GitHub](https://img.shields.io/badge/GitHub-Cloudadapt-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Cloudadapt)
 
 
