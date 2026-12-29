@@ -6,7 +6,7 @@ align="center">
 
 ### Cybersecurity Analyst | Security Operations (SOC) | Cloud Security | Identity Security
 
-**Texas, USA** ┬╖ [LinkedIn](https://www.linkedin.com/in/kemi-ogunniyi/) ┬╖ [GitHub](https://github.com/Cloudadapt)
+**Texas, USA** [GitHub](https://github.com/Cloudadapt)
 
 ![SOC](https://img.shields.io/badge/Focus-Security_Operations-0e7490?style=for-the-badge) ![IAM](https://img.shields.io/badge/Identity-IAM-6d28d9?style=for-the-badge) ![Cloud](https://img.shields.io/badge/Cloud-AWS_%26_Azure-2563eb?style=for-the-badge)
 
@@ -45,11 +45,11 @@ My portfolio combines **technical implementation**, **security investigation lea
 - Published sanitized screenshots, implementation documentation, an architecture image, and example KQL validation queries.
 - **Evidence boundary:** Endpoint onboarding and DCR resource selection are documented; a successful end-to-end per-device log-ingestion investigation should be verified separately before claiming it as completed.
 
-[**Explore the project and evidence ΓåÆ**](https://github.com/Cloudadapt/azure-Arc-Machine-onboarding)
+[**Explore the project and evidence **](https://github.com/Cloudadapt/azure-Arc-Machine-onboarding)
 
 ### [Cloud Security Portfolio](https://github.com/Cloudadapt/cloud-security-portfolio)
 
-**AWS security ┬╖ Terraform ┬╖ Python ┬╖ Shell**
+**AWS security  Terraform  Python  Shell**
 
 Repository includes cloud security material organized around a secure AWS baseline, hardening and detection, and CI/CD supply-chain incident response. Explore the individual directories for project scope and evidence.
 
@@ -57,7 +57,7 @@ Repository includes cloud security material organized around a secure AWS baseli
 
 ###  [Web Server Automation with Ansible](https://github.com/Cloudadapt/ansible-playbook-nginx)
 
-**Ansible ┬╖ Nginx ┬╖ Ubuntu ┬╖ AWS EC2**
+**Ansible  Nginx  Ubuntu  AWS EC2**
 
 Infrastructure automation playbook and templates for a WordPress/Nginx setup on Ubuntu EC2, with configuration placeholders documented in the repository.
 
