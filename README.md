@@ -1,6 +1,6 @@
 
 
-![Cybersecurity portfolio banner] assets/cybersecurity-banner.png
+[![Cybersecurity portfolio banner] assets/cybersecurity-banner.png](https://github.com/Cloudadapt/Cloudadapt/blob/main/cybersecurity-banner.png)
  
  Hi, I'm Grace Ogunniyi
 
