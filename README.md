@@ -37,7 +37,7 @@ My portfolio combines **technical implementation**, **security investigation lea
 
 ### [Azure Arc & Microsoft Sentinel: Secure Hybrid Endpoint Onboarding](https://github.com/Cloudadapt/azure-Arc-Machine-onboarding)
 
-**SOC training lab | Azure Arc ┬╖ Microsoft Sentinel ┬╖ Windows ┬╖ PowerShell ┬╖ Azure RBAC**
+**SOC training lab | Azure Arc  Microsoft Sentinel  Windows  PowerShell  Azure RBAC**
 
 - Registered a Windows endpoint with Azure Arc in a shared training environment.
 - Documented Azure identity, authorization, endpoint registration, and security monitoring configuration.
@@ -61,7 +61,7 @@ Repository includes cloud security material organized around a secure AWS baseli
 
 Infrastructure automation playbook and templates for a WordPress/Nginx setup on Ubuntu EC2, with configuration placeholders documented in the repository.
 
-[**View automation project ΓåÆ**](https://github.com/Cloudadapt/ansible-playbook-nginx)
+[**View automation project ](https://github.com/Cloudadapt/ansible-playbook-nginx)
 
 ##  Next SOC portfolio milestones
 
@@ -72,7 +72,7 @@ Infrastructure automation playbook and templates for a WordPress/Nginx setup on 
 
 ##  Credentials
 
-- AWS Certified Solutions Architect ΓÇô Associate
+- AWS Certified Solutions Architect- Associate
 - AWS Certified Cloud Practitioner
 - CISA ΓÇô Examination Passed *(not represented as certification awarded)*
 - Certified ScrumMaster (CSM)
