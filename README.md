@@ -1,8 +1,8 @@
-<div align="center">
+align="center">
 
 ![Cybersecurity portfolio banner](assets/cybersecurity-banner.png)
 
-# ≡ƒæï Hi, I'm Grace Ogunniyi
+ Hi, I'm Grace Ogunniyi
 
 ### Cybersecurity Analyst | Security Operations (SOC) | Cloud Security | Identity Security
 
@@ -12,13 +12,13 @@
 
 </div>
 
-## ≡ƒöÄ About me
+## About me
 
 I'm a cybersecurity and IT audit professional with experience in enterprise identity security, cloud access governance, technology risk, and security control assessments. I'm expanding my hands-on **SOC and security monitoring** skills through documented labs involving Azure Arc, Microsoft Sentinel, Windows security events, and cloud identity controls.
 
 My portfolio combines **technical implementation**, **security investigation learning**, and **risk-based documentation**. I distinguish completed lab evidence from planned exercises and professional production work.
 
-## ≡ƒ¢í∩╕Å Security operations & technical toolkit
+## Security operations & technical toolkit
 
 <div align="center">
 
@@ -33,9 +33,9 @@ My portfolio combines **technical implementation**, **security investigation lea
 - **Infrastructure and automation:** AWS, Azure, Linux, Terraform, Ansible, Docker, Python, Bash, PowerShell, Git and GitHub.
 - **Security assurance:** NIST CSF, NIST SP 800-53, ISO 27001, SOX controls, risk assessments, control testing, issue remediation.
 
-## ≡ƒîƒ Featured hands-on projects
+##  Featured hands-on projects
 
-### ≡ƒö╡ [Azure Arc & Microsoft Sentinel: Secure Hybrid Endpoint Onboarding](https://github.com/Cloudadapt/azure-Arc-Machine-onboarding)
+### [Azure Arc & Microsoft Sentinel: Secure Hybrid Endpoint Onboarding](https://github.com/Cloudadapt/azure-Arc-Machine-onboarding)
 
 **SOC training lab | Azure Arc ┬╖ Microsoft Sentinel ┬╖ Windows ┬╖ PowerShell ┬╖ Azure RBAC**
 
@@ -47,7 +47,7 @@ My portfolio combines **technical implementation**, **security investigation lea
 
 [**Explore the project and evidence ΓåÆ**](https://github.com/Cloudadapt/azure-Arc-Machine-onboarding)
 
-### Γÿü∩╕Å [Cloud Security Portfolio](https://github.com/Cloudadapt/cloud-security-portfolio)
+### [Cloud Security Portfolio](https://github.com/Cloudadapt/cloud-security-portfolio)
 
 **AWS security ┬╖ Terraform ┬╖ Python ┬╖ Shell**
 
@@ -55,7 +55,7 @@ Repository includes cloud security material organized around a secure AWS baseli
 
 [**View repository ΓåÆ**](https://github.com/Cloudadapt/cloud-security-portfolio)
 
-### ΓÜÖ∩╕Å [Web Server Automation with Ansible](https://github.com/Cloudadapt/ansible-playbook-nginx)
+###  [Web Server Automation with Ansible](https://github.com/Cloudadapt/ansible-playbook-nginx)
 
 **Ansible ┬╖ Nginx ┬╖ Ubuntu ┬╖ AWS EC2**
 
@@ -63,14 +63,14 @@ Infrastructure automation playbook and templates for a WordPress/Nginx setup on 
 
 [**View automation project ΓåÆ**](https://github.com/Cloudadapt/ansible-playbook-nginx)
 
-## ≡ƒôî Next SOC portfolio milestones
+##  Next SOC portfolio milestones
 
 - [ ] Validate Windows security event ingestion from the specific onboarded endpoint.
 - [ ] Document one sanitized authentication-event investigation with KQL query, evidence, and conclusion.
 - [ ] Document an alert triage exercise and escalation decision in a training environment.
 - [ ] Add a concise incident report with scope, timeline, findings, and recommended remediation.
 
-## ≡ƒÄô Credentials
+##  Credentials
 
 - AWS Certified Solutions Architect ΓÇô Associate
 - AWS Certified Cloud Practitioner
@@ -79,7 +79,7 @@ Infrastructure automation playbook and templates for a WordPress/Nginx setup on 
 - ICAgile Certified Professional ΓÇô Agile Coaching (ICP-ACC)
 - B.Sc., Information Technology, University of Benin
 
-## ≡ƒñ¥ Let's connect
+##  Let's connect
 
 I'm interested in **SOC Analyst, Cybersecurity Analyst, Security Operations, Cloud Security, and Identity Security** opportunities.
 
