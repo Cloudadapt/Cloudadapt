@@ -1,6 +1,3 @@
-align="center">
-
-![Cybersecurity portfolio banner](assets/cybersecurity-banner.png)
 
  Hi, I'm Grace Ogunniyi
 
