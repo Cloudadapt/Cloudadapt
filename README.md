@@ -72,12 +72,13 @@ Infrastructure automation playbook and templates for a WordPress/Nginx setup on 
 
 ##  Credentials
 
+- B.Sc., Information Technology, University of Benin                 2006
 - AWS Certified Solutions Architect- Associate
 - AWS Certified Cloud Practitioner
-- CISA ΓÇô Examination Passed *(not represented as certification awarded)*
+- Certified Information Systems Auditor (CISA) Examination Passed 
 - Certified ScrumMaster (CSM)
-- ICAgile Certified Professional ΓÇô Agile Coaching (ICP-ACC)
-- B.Sc., Information Technology, University of Benin
+- ICAgile Certified Professional - Agile Coaching (ICP-ACC)
+
 
 ##  Let's connect
 
